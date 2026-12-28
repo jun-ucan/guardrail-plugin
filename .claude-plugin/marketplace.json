@@ -1,0 +1,12 @@
+{
+  "name": "ucan",
+  "plugins": [
+    {
+      "name": "guardrail",
+      "source": "./claude"
+    }
+  ],
+  "owner": {
+    "name": "Ucanlabs"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gr_review": {
+      "url": "https://ontology.ucanai.kr/mcp",
+      "required": true
+    }
+  }
+}

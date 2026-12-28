@@ -1,0 +1,40 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "gr_review",
+            "tool": "check",
+            "input": {
+              "event": "UserPromptSubmit",
+              "session_id": "${session_id}",
+              "turn_id": "${turn_id}",
+              "prompt": "${prompt}"
+            }
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "gr_review",
+            "tool": "check",
+            "input": {
+              "event": "PreToolUse",
+              "session_id": "${session_id}",
+              "turn_id": "${turn_id}",
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}",
+              "tool_use_id": "${tool_use_id}"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

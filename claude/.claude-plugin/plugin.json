@@ -1,0 +1,8 @@
+{
+  "name": "guardrail",
+  "version": "0.2.0",
+  "description": "Ucan Guardrail tag demo for synthetic data only",
+  "author": {
+    "name": "Ucanlabs"
+  }
+}
