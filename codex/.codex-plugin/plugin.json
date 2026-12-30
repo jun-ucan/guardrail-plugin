@@ -1,7 +1,7 @@
 {
   "name": "guardrail",
-  "version": "0.2.0",
-  "description": "Ucan Guardrail tag demo for synthetic data only",
+  "version": "0.3.0",
+  "description": "Guardrail \uc5c5\ubb34 \uacc4\ud68d \uc2ec\uc0ac",
   "mcpServers": "./.mcp.json",
   "author": {
     "name": "Ucanlabs"
